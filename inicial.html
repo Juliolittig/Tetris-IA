@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tetris Classic</title>
+
+    <link rel="stylesheet" href="inicial.css">
+    <script src="inicial.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>TETRIS</h1>
+            <p>CLASSIC EDITION</p>
+        </header>
+
+        <section class="game-container">
+
+            <!-- Tabuleiro principal -->
+            <div class="board-container">
+
+                <div class="board" id="board"
+                     role="grid"
+                     aria-label="Tabuleiro de Tetris com 10 colunas e 20 linhas"
+                     title="Clique ou arraste para mover a peça. Botão direito gira no sentido horário; Shift + botão direito ou roda para cima gira para trás. Roda para baixo desce. Duplo clique solta. Botão do meio reserva.">
+                </div>
+
+            </div>
+
+            <!-- Painel lateral -->
+            <aside class="sidebar">
+
+                <button id="start-button" type="button">
+                    INICIAR JOGO
+                </button>
+
+                <div class="game-actions">
+                    <button id="pause-button" type="button" disabled>PAUSAR</button>
+                    <button id="new-game-button" type="button">NOVO JOGO</button>
+                </div>
+
+                <p class="status" id="status" aria-live="polite">
+                    Estrutura visual carregada.
+                </p>
+
+                <section class="panel score-panel">
+
+                    <h2>PONTUAÇÃO</h2>
+
+                    <div class="score" id="score">
+                        000000
+                    </div>
+                    <p>RECORDE: <strong id="best-score">000000</strong></p>
+
+                </section>
+
+                <section class="panel next-panel">
+
+                    <h2>PRÓXIMA PEÇA</h2>
+
+                    <div class="next-piece" id="next-piece"
+                         aria-label="Prévia de uma peça em formato de T">
+                    </div>
+
+                </section>
+
+                <section class="panel hold-panel">
+
+                    <h2>RESERVA <small>(C)</small></h2>
+
+                    <div class="next-piece" id="hold-piece" aria-label="Nenhuma peça reservada"></div>
+
+                </section>
+
+                <section class="panel stats-panel">
+
+                    <h2>ESTATÍSTICAS</h2>
+
+                    <p>LINHAS: <strong id="lines">0</strong></p>
+                    <p>NÍVEL: <strong id="level">1</strong></p>
+
+                </section>
+
+                <section class="panel sound-panel">
+                    <h2>SOM</h2>
+                    <button id="mute-button" type="button" aria-pressed="false">SOM: LIGADO</button>
+                    <label for="volume-slider">Volume</label>
+                    <input id="volume-slider" type="range" min="0" max="100" value="45">
+                </section>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
